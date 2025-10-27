@@ -1,0 +1,7 @@
+{
+  "assets": ["index.html", "recibo.html", "utils/**/*"],
+  "pkg": {
+    "scripts": ["server.js", "utils/*.js"],
+    "targets": ["node18-win-x64"]
+  }
+}
